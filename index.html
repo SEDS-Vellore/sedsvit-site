@@ -418,7 +418,7 @@ V.journal = () => head('05', 'Journal', 'Field', 'notes', 'Everything SEDS VIT w
 
 let hYear = '2026';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-const npWrap = (inner) => `<div style="${paper};background-image:var(--noise);padding:40px max(4.4vw,16px) 72px">${inner}</div>`;
+const npWrap = (inner) => `<div class="np" style="${paper};background-image:var(--noise);padding:40px max(4.4vw,16px) 72px">${inner}</div>`;
 const cap = (s, c) => `<span style="font-family:'Libre Caslon Text',serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;${c ? 'color:' + c : ''}">${s}</span>`;
 V.harriot = () => npWrap(`<div style="display:flex;justify-content:space-between;gap:16px"><a href="#journal" style="text-decoration:none">${cap('← Journal')}</a>${cap('SEDS VIT · Vellore')}</div>
 <header style="border-bottom:3px double #141210;padding:20px 0 14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px"><h1 style="font-family:UnifrakturMaguntia,serif;font-size:clamp(52px,8vw,96px);line-height:1">The Harriot</h1><p style="font-family:'Libre Caslon Text',serif;max-width:440px;color:#3A342A">Every issue of the SEDS VIT newsletter, with each year's annual report and magazine.</p></header>
@@ -635,6 +635,7 @@ document.addEventListener('click', (e) => { if (e.target.id === 'replayIntro') {
 .tile .h{line-height:.95}
 .fl{display:flex;flex-direction:column;gap:8px}
 @media (max-width:860px){.np-grid{grid-template-columns:1fr!important}.np-grid aside{border-left:0!important;padding-left:0!important;border-top:1px solid #141210;padding-top:16px}}
+.np p,.np figcaption{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .dc::first-letter{float:left;font:900 64px/.85 'Playfair Display',serif;padding:6px 8px 0 0}
 @media(min-width:960px){.np-main{grid-column:auto}}
 .fl input,.fl select,.fl textarea{min-height:48px;background:var(--p1);border:1px solid var(--ln2);color:var(--ink);font:16px 'Instrument Sans',sans-serif;padding:10px 14px;text-transform:none;letter-spacing:0}
